@@ -1,0 +1,10 @@
+{
+  "name": "pyrora-upload-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Forward multipart uploads to apimart upload API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
